@@ -1102,30 +1102,75 @@
     .ctv-bar b{font-size:.75rem;font-weight:800;letter-spacing:.08em}
     .ctv-bar span{font-size:.8rem;font-weight:600}
     .ctv-bar button{min-height:40px;padding:0 1rem;border:0;border-radius:99px;background:#7a4d00;color:#fff;font:inherit;font-size:.82rem;font-weight:800;cursor:pointer}
-    .ctv-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.75rem;padding:1rem 2rem;background:#0f2340;color:#fff}
-    .ctv-head .ctv-brand{display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap}
-    .ctv-head .ctv-brand b{font-size:1.05rem;font-weight:800;letter-spacing:0}
-    .ctv-head .ctv-brand span,.ctv-head .ctv-who{font-size:.9rem;color:#c9d6e6}
-    .ctv-head .ctv-who{display:flex;align-items:center;gap:.8rem}
-    .ctv-head .ctv-who button{min-height:40px;padding:0 .9rem;border:1px solid #5e7898;border-radius:8px;background:transparent;color:#93a7bf;font:inherit;font-size:.8rem;font-weight:600;cursor:not-allowed}
-    .ctv-main{max-width:1100px;margin:0 auto;padding:2rem 1.5rem 3rem;box-sizing:border-box;display:flex;flex-direction:column;gap:1.4rem}
-    .ctv-main h1{margin:0 0 .25rem;font-size:1.6rem}
-    .ctv-main h2{margin:0 0 .75rem;font-size:1.1rem}
+    
+    .ctv{background:#f5f5f7;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;--ctv-sh:0 1px 2px rgba(10,22,40,.04),0 6px 18px rgba(10,22,40,.07)}
+    .ctv-hd{position:sticky;top:57px;z-index:1;background:rgba(255,255,255,.8);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
+    .ctv-hd-in{max-width:1120px;margin:0 auto;padding:10px 32px;min-height:64px;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+    .ctv-hd .brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+    .ctv-hd .mk{width:32px;height:32px;border-radius:9px;background:linear-gradient(180deg,#2f96f4,#0a5fb4);display:flex;align-items:center;justify-content:center;flex:none}
+    .ctv-hd .wm{font-size:17px;font-weight:700;letter-spacing:-.2px;color:#1d1d1f}
+    .ctv-hd .wm span{font-weight:500;color:#6e6e73}
+    .ctv-hd .ctv-chip{font-size:13px;font-weight:600;letter-spacing:normal;text-transform:none;background:#f0f0f3;color:#1d1d1f;padding:5px 11px;border-radius:99px}
+    .ctv-hd .who{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:500}
+    .ctv-hd .av{width:32px;height:32px;border-radius:50%;background:#e3eefb;color:#0a5fb4;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+    .ctv-hd .who button{font:inherit;font-size:14px;font-weight:500;padding:0 16px;height:40px;border-radius:99px;border:0;background:#f0f0f3;color:#1d1d1f;cursor:not-allowed}
+    .ctv-main{max-width:1120px;width:100%;margin:0 auto;padding:32px 32px 56px;box-sizing:border-box;display:flex;flex-direction:column;gap:28px}
+    .ctv-main h2{margin:0;font-size:24px;font-weight:700;letter-spacing:-.4px}
     .ctv-main p{margin:0}
-    .ctv-sub{color:#3f566d;font-size:.9rem}
-    .ctv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}
-    .ctv-card{display:flex;flex-direction:column;gap:.6rem;background:#fff;border:1px solid #dce5ee;border-radius:12px;padding:1.1rem}
-    .ctv-card .top{display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
-    .ctv-card .top b{font-size:1.05rem}
-    .ctv-card .top span,.ctv-card .meta{font-size:.78rem;color:#52667b}
-    .ctv-card .sites{font-size:.82rem;color:#3f566d}
-    .ctv-tags{display:flex;gap:.5rem;flex-wrap:wrap}
-    .ctv-tag{font-size:.75rem;font-weight:700;border-radius:6px;padding:.25rem .6rem}
-    .ctv-tag.owe{color:#8a2a1f;background:#fbe9e7}.ctv-tag.exp{color:#6b3f05;background:#fdf3e2}.ctv-tag.ok{color:#1f6a55;background:#e9f5f1}.ctv-tag.n{color:#3f4c5e;background:#eef1f5}
-    .ctv-card .open{align-self:flex-start;min-height:44px;padding:0 1.1rem;border:0;border-radius:8px;background:#9fb3c7;color:#fff;font:inherit;font-size:.85rem;font-weight:700;cursor:not-allowed}
-    .ctv-rules{font-size:.78rem;color:#52667b;line-height:1.5;background:#fff;border:1px dashed #c9d6e6;border-radius:8px;padding:.7rem .8rem}
-    .ctv-note{font-size:.78rem;color:#52667b;line-height:1.5}
-    @media(max-width:700px){.ctv-grid{grid-template-columns:1fr}.ctv-bar,.ctv-head{padding-left:1rem;padding-right:1rem}.ctv-main{padding:1.4rem 1rem 2.5rem}}
+    .ctv-sec{display:flex;flex-direction:column;gap:14px}
+    .ctv-eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0a5fb4}
+    .ctv-hero{position:relative;border-radius:24px;overflow:hidden;min-height:340px;display:flex;align-items:flex-end;background:#0b2a4c url("/assets/library/08-building-perspective.jpg") center 40%/cover no-repeat;box-shadow:0 1px 2px rgba(10,22,40,.06),0 12px 32px rgba(10,22,40,.14);color:#fff}
+    .ctv-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,13,26,.88) 0%,rgba(5,13,26,.58) 45%,rgba(5,13,26,.06) 85%)}
+    .ctv-hero .in{position:relative;padding:40px 44px;display:flex;flex-direction:column;gap:10px;max-width:780px}
+    .ctv-hero .ctv-eyebrow{color:#7DC4EB}
+    .ctv-hero h1{margin:0;color:#fff;font-size:46px;font-weight:700;letter-spacing:-1.2px;line-height:1.06}
+    .ctv-hero h1 span{display:block;color:#7DC4EB}
+    .ctv-hero p{font-size:18px;line-height:1.45;color:rgba(255,255,255,.85)}
+    .ctv-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .ctv-stat{background:#fff;border-radius:18px;padding:22px 24px;box-shadow:var(--ctv-sh);display:flex;flex-direction:column;gap:6px}
+    .ctv-stat .k{font-size:13px;font-weight:600;color:#6e6e73}
+    .ctv-stat .v{font-size:40px;font-weight:700;letter-spacing:-1px;line-height:1.1;font-variant-numeric:tabular-nums}
+    .ctv-stat .v.crit{color:#b42318}.ctv-stat .v.warn{color:#8a5c00}
+    .ctv-stat .n{font-size:13px;color:#6e6e73}
+    .ctv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:16px}
+    .ctv-tile{display:flex;gap:18px;align-items:flex-start;background:#fff;border-radius:18px;padding:24px;box-shadow:var(--ctv-sh);color:#1d1d1f}
+    .ctv-tile .ic{flex:none;width:52px;height:52px;border-radius:14px;background:#e3eefb;display:flex;align-items:center;justify-content:center}
+    .ctv-tile .bd{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}
+    .ctv-tile .nm{font-size:20px;font-weight:700;letter-spacing:-.3px}
+    .ctv-tile .sites{font-size:15px;color:#6e6e73}
+    .ctv-tile .meta{font-size:13px;color:#6e6e73;margin-top:6px}
+    .ctv-tile .chev{flex:none;margin-top:16px}
+    .ctv-tags{display:flex;gap:8px;flex-wrap:wrap}
+    .ctv-tile .ctv-tags{margin-top:6px}
+    .ctv-tag{font-size:13px;font-weight:600;border-radius:99px;padding:5px 11px;white-space:nowrap}
+    .ctv-tag.owe{color:#b42318;background:#fdecea}.ctv-tag.exp{color:#8a5c00;background:#fff3da}.ctv-tag.ok{color:#1a7f45;background:#e6f6ec}.ctv-tag.n{color:#0a4a8c;background:#e3eefb}.ctv-tag.g{color:#3a3a3c;background:#f0f0f3}
+    .ctv-tile.rfp{border-radius:22px;padding:28px;gap:28px;flex-wrap:wrap;align-items:center}
+    .ctv-tile.rfp .bd{flex:1 1 420px}
+    .ctv-tile.rfp .nm{font-size:24px;letter-spacing:-.5px;line-height:1.2}
+    .ctv-tile.rfp .due{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding-left:28px;border-left:1px solid #e8e8ed}
+    .ctv-tile .due .dt{display:flex;flex-direction:column;gap:2px}
+    .ctv-tile .due .k{font-size:13px;font-weight:600;color:#6e6e73}
+    .ctv-tile .due .v{font-size:22px;font-weight:700;letter-spacing:-.3px}
+    .ctv-tile .due .n{font-size:13px;color:#6e6e73}
+    .ctv-btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 22px;border:0;border-radius:99px;background:#0a71e0;color:#fff;font:inherit;font-size:15px;font-weight:600;cursor:not-allowed}
+    .ctv-btn.ghost{background:#fff;color:#0a71e0;box-shadow:inset 0 0 0 1.5px #0a71e0;flex:none}
+    .ctv-closed{background:#fff;border-radius:18px;box-shadow:var(--ctv-sh);padding:18px 24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+    .ctv-closed b{font-size:17px;font-weight:600}
+    .ctv-closed .t{font-size:14px;color:#6e6e73;margin-top:4px}
+    .ctv-list{display:flex;flex-direction:column;gap:12px}
+    .ctv-note{font-size:13px;color:#6e6e73;line-height:1.5;max-width:760px}
+    .ctv-rules{font-size:13px;color:#6e6e73;line-height:1.5;background:#fff;border:1px dashed #c9d6e6;border-radius:12px;padding:12px 14px}
+    @media(max-width:700px){
+      .ctv-bar{padding-left:1rem;padding-right:1rem}
+      .ctv-hd{position:static}.ctv-hd-in{padding:8px 16px}.ctv-hd .wm span,.ctv-hd .who .nm{display:none}
+      .ctv-main{padding:16px 16px 40px;gap:20px}
+      .ctv-hero{min-height:220px;border-radius:20px}
+      .ctv-hero::before{background:linear-gradient(0deg,rgba(5,13,26,.88) 0%,rgba(5,13,26,.4) 65%,rgba(5,13,26,.08) 100%)}
+      .ctv-hero .in{padding:20px}.ctv-hero h1{font-size:28px;letter-spacing:-.5px}.ctv-hero p{font-size:15px}
+      .ctv-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ctv-stat{padding:16px}.ctv-stat .v{font-size:32px}.ctv-stat .n,.ctv-stat.c3{display:none}
+      .ctv-tile,.ctv-tile.rfp{padding:18px;gap:14px}.ctv-tile .ic{width:44px;height:44px;border-radius:12px}.ctv-tile .nm,.ctv-tile.rfp .nm{font-size:17px}.ctv-tile .chev{margin-top:12px}
+      .ctv-tile.rfp .due{padding:16px 0 0;border-left:0;border-top:1px solid #e8e8ed;width:100%}
+    }
     
     
     .adm-view{display:none;min-height:calc(100svh - 68px);background:#f4f7fa}
@@ -1711,7 +1756,7 @@
         
         <button class="bell-btn" id="bellBtn" type="button" aria-label="Alerts" aria-haspopup="true" aria-expanded="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="bell-count" id="bellCount" hidden></span></button>
         <button class="profile-trigger" id="profileTrigger" type="button" aria-expanded="false"><span class="avatar" id="avatarInitials">P</span><span class="profile-name" id="profileName">Welcome</span><span class="chevron" aria-hidden="true"></span></button>
-        <div class="profile-menu" aria-label="Profile menu"><button type="button" id="profileMenuBtn">Your Profile</button><button type="button" class="menu-ml" id="phoneMyListBtn" hidden>My List</button><button type="button" class="menu-phone" id="phoneTrainingBtn" hidden>Training</button><button type="button" class="menu-phone" id="phoneHelpBtn">Help</button><button type="button" class="pt-install" id="ptInstallMenuBtn">Add to Home Screen</button><button id="viewAsClientBtn" type="button" hidden>View as client</button><button id="viewAsContractorBtn" type="button" hidden>View as contractor</button><button type="button" id="exitClientViewBtn" hidden>Exit client view</button><div class="menu-sep"></div><button id="logoutBtn" type="button">Sign Out</button><div id="hubBuildLabel" class="build-label">PULSE Hub v3m</div></div>
+        <div class="profile-menu" aria-label="Profile menu"><button type="button" id="profileMenuBtn">Your Profile</button><button type="button" class="menu-ml" id="phoneMyListBtn" hidden>My List</button><button type="button" class="menu-phone" id="phoneTrainingBtn" hidden>Training</button><button type="button" class="menu-phone" id="phoneHelpBtn">Help</button><button type="button" class="pt-install" id="ptInstallMenuBtn">Add to Home Screen</button><button id="viewAsClientBtn" type="button" hidden>View as client</button><button id="viewAsContractorBtn" type="button" hidden>View as contractor</button><button type="button" id="exitClientViewBtn" hidden>Exit client view</button><div class="menu-sep"></div><button id="logoutBtn" type="button">Sign Out</button><div id="hubBuildLabel" class="build-label">PULSE Hub v3n</div></div>
         <div class="alerts-pop" id="alertsPop" role="dialog" aria-label="Alerts"><div class="alerts-head"><strong id="alertsHeadTitle">Your alerts</strong><span id="alertsHeadSub"></span></div><ul class="alerts-list" id="alertsList"></ul><div class="alerts-foot"><button id="alertsMarkAll" type="button">Mark all as read</button><button class="muted" id="alertsOpenBoard" type="button">Open the build board</button></div></div>
       </div>
     </header>
@@ -2808,25 +2853,34 @@
   
   <div class="ctv" id="contractorView" role="dialog" aria-modal="true" aria-labelledby="ctvTitle" hidden>
     <div class="ctv-bar" role="status"><div><b>CONTRACTOR VIEW</b> <span>Sample contractor. Nothing here is saved.</span></div><button type="button" id="ctvExitBtn">Exit contractor view</button></div>
-    <header class="ctv-head"><div class="ctv-brand"><b>PULSE Contractor Portal</b><span>Schindler</span></div><div class="ctv-who">Pat Rivera <button type="button" disabled title="Not available in the preview">Sign out</button></div></header>
+    
+    <header class="ctv-hd"><div class="ctv-hd-in"><div class="brand"><span class="mk" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8l4 -16l3 8h4"/></svg></span><b class="wm">PULSE <span>Contractor Portal</span></b><span class="ctv-chip">Schindler</span></div><div class="who"><span class="av" aria-hidden="true">PR</span><span class="nm">Pat Rivera</span><button type="button" disabled title="Not available in the preview">Sign Out</button></div></div></header>
     <main class="ctv-main">
-      <div><h1 id="ctvTitle">Hello, Pat</h1><p class="ctv-sub">Here is everything shared with you at Schindler.</p></div>
-      <section aria-labelledby="ctvCr">
+      <section class="ctv-hero" aria-labelledby="ctvTitle"><div class="in"><div class="ctv-eyebrow" id="ctvHello">Good morning, Pat · Schindler</div><h1 id="ctvTitle">Every project. Every report. <span>One place.</span></h1><p>The inspection reports and corrections your building owners share with you, always current.</p></div></section>
+      <div class="ctv-stats"><div class="ctv-stat"><span class="k">Corrections you owe</span><span class="v crit">2</span><span class="n">1 overdue, at Lakeshore Health</span></div><div class="ctv-stat"><span class="k">Certificate expiring</span><span class="v warn">1</span><span class="n">Within 60 days</span></div><div class="ctv-stat c3"><span class="k">Clients shared with you</span><span class="v">2</span><span class="n">8 locations in all</span></div></div>
+      <section class="ctv-sec" aria-labelledby="ctvCr">
         <h2 id="ctvCr">Compliance Reports</h2>
         <div class="ctv-grid">
-          <div class="ctv-card"><div class="top"><b>Lakeshore Health</b><span>Until [agreement end]</span></div><div class="sites">North Tower, South Pavilion</div><div class="ctv-tags"><span class="ctv-tag owe">7 corrections you owe</span><span class="ctv-tag exp">1 certificate expiring</span></div></div>
-          <div class="ctv-card"><div class="top"><b>Harbor Point Offices</b><span>Until [agreement end]</span></div><div class="sites">All 6 sites</div><div class="ctv-tags"><span class="ctv-tag ok">Nothing owed</span></div></div>
+          <div class="ctv-tile"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0a5fb4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3"/></svg></span><span class="bd"><span class="nm">Lakeshore Health</span><span class="sites">Lakeshore Medical Pavilion: North Tower, South Pavilion</span><span class="ctv-tags"><span class="ctv-tag owe">2 corrections you owe</span><span class="ctv-tag exp">1 certificate expiring</span></span><span class="meta" id="ctvUntil1">Shared with you until Jun 30</span></span><span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#aeaeb2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span></div>
+          <div class="ctv-tile"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0a5fb4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M3 21h18M8 8h3M8 12h3M8 16h3"/></svg></span><span class="bd"><span class="nm">Harbor Point Offices</span><span class="sites">All 6 sites</span><span class="ctv-tags"><span class="ctv-tag ok">Nothing owed</span></span><span class="meta" id="ctvUntil2">Shared with you until Mar 31</span></span><span class="chev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#aeaeb2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span></div>
         </div>
       </section>
-      <section aria-labelledby="ctvRfp">
-        <h2 id="ctvRfp">RFPs</h2>
-        <div class="ctv-card"><div class="top"><b>Harbor Point Offices Maintenance Agreement RFP</b><span class="ctv-tag n">Intends to bid</span></div><div class="meta">6 sites. Bids due [date], [time] Central.</div><div class="sites">Documents, questions and addenda, and Schindler's bid.</div><button type="button" class="open" disabled title="Not available in the preview">Open the RFP</button></div>
+      <section class="ctv-sec" aria-labelledby="ctvRfp">
+        <h2 id="ctvRfp">Open RFPs</h2>
+        <div class="ctv-tile rfp"><span class="bd"><span class="ctv-eyebrow">Harbor Point Offices · 6 sites</span><span class="nm">Harbor Point Offices Maintenance Agreement RFP</span><span class="ctv-tags"><span class="ctv-tag n">Intends to bid</span><span class="ctv-tag g">Bid saved as draft</span><span class="ctv-tag exp">1 addendum to acknowledge</span></span></span><span class="due"><span class="dt"><span class="k">Bids due</span><span class="v" id="ctvDue">In 20 days, 2:00 PM Central</span><span class="n">20 days left</span></span><button type="button" class="ctv-btn" disabled title="Not available in the preview">Open RFP</button></span></div>
       </section>
-      <p class="ctv-note">Each contractor sees only what was shared with their own email. A coworker at the same company may see different clients or RFPs.</p>
+      <section class="ctv-sec" aria-labelledby="ctvClosed">
+        <h2 id="ctvClosed">Closed</h2>
+        <div class="ctv-list">
+          <div class="ctv-closed"><div><b>Lakeshore Health Maintenance Agreement RFP</b><div class="t" id="ctvClosed1">Closed recently. Awarded to Schindler. Documents are no longer available here. Your receipt is.</div></div><button type="button" class="ctv-btn ghost" disabled title="Not available in the preview">Your Receipt</button></div>
+          <div class="ctv-closed"><div><b>Riverside Plaza Modernization RFP</b><div class="t" id="ctvClosed2">Closed recently. Cancelled. Documents are no longer available here.</div></div></div>
+        </div>
+      </section>
+      <p class="ctv-note">You see only what has been shared with your email. Coworkers at your company may see different clients or RFPs. Questions about access? Ask the building owner or your VDA contact.</p>
       <p class="ctv-rules">Preview: sample names only. Nothing can be saved, sent, uploaded or downloaded, and no real contractor's access or RFPs are read. Each time you open contractor view, it is recorded in the Activity log.</p>
     </main>
   </div>
-  <script>(function(){"use strict";var KEY="pulse_hub_view";function $(id){return document.getElementById(id)}var body=document.body,view=$("contractorView");function cu(){try{return CURRENT_USER||null}catch(e){return null}}function isAdmin(){var u=cu();return!!(u&&u.hubRole==="Admin"&&u.userType!=="client"&&!u.preview)}function canView(){var u=cu();return!!(u&&u.userType!=="client"&&!u.preview&&(u.hubRole==="Admin"||u.canViewAs===true))}function token(){return PulseHub.token()}function stored(){try{return sessionStorage.getItem(KEY)}catch(e){return null}}var lastFocus=null;function show(){if(!view)return;lastFocus=document.activeElement;view.hidden=false;body.classList.add("contractor-preview");var x=$("ctvExitBtn");if(x)x.focus()}function hide(){if(!view)return;view.hidden=true;body.classList.remove("contractor-preview");if(lastFocus&&lastFocus.focus){try{lastFocus.focus()}catch(e){}}}function log(){var headers={"Content-Type":"application/json"};var t=token();if(t)headers.Authorization="Bearer "+t;try{fetch(WORKER_URL+"/view-as",{method:"POST",credentials:"include",headers:headers,body:JSON.stringify({view:"contractor"}),keepalive:true}).catch(function(){})}catch(e){}}function start(){if(!canView())return;try{sessionStorage.setItem(KEY,"contractor")}catch(e){}log();show()}function exit(){try{if(stored()==="contractor")sessionStorage.removeItem(KEY)}catch(e){}hide()}["viewAsContractorBtn","adminViewContractorBtn","adminPhoneContractorBtn"].forEach(function(id){var el=$(id);if(el)el.addEventListener("click",start)});var x=$("ctvExitBtn");if(x)x.addEventListener("click",exit);if(view)view.addEventListener("keydown",function(e){if(e.key==="Escape"){e.preventDefault();exit()}});function syncViewButtons(){var on=canView();["viewAsClientBtn","viewAsContractorBtn"].forEach(function(id){var el=$(id);if(el)el.hidden=!on})}var m=$("manageUsersBtn");if(m){var sync=function(){["adminViewContractorBtn","adminPhoneContractorBtn"].forEach(function(id){var el=$(id);if(el)el.hidden=m.hidden});syncViewButtons()};sync();new MutationObserver(sync).observe(m,{attributes:true,attributeFilter:["hidden"]})}var tries=0;(function wait(){var u=cu();if(!u){if(++tries<75)setTimeout(wait,200);return}syncViewButtons();if(stored()!=="contractor")return;if(canView())show();else{try{sessionStorage.removeItem(KEY)}catch(e){}}})()})();</script>
+  <script>(function(){"use strict";var KEY="pulse_hub_view";function $(id){return document.getElementById(id)}var body=document.body,view=$("contractorView");function cu(){try{return CURRENT_USER||null}catch(e){return null}}function isAdmin(){var u=cu();return!!(u&&u.hubRole==="Admin"&&u.userType!=="client"&&!u.preview)}function canView(){var u=cu();return!!(u&&u.userType!=="client"&&!u.preview&&(u.hubRole==="Admin"||u.canViewAs===true))}function token(){return PulseHub.token()}function stored(){try{return sessionStorage.getItem(KEY)}catch(e){return null}}var lastFocus=null;function fillDates(){function set(id,t){var e=$(id);if(e)e.textContent=t}var now=new Date,h=now.getHours();var md=function(d){return d.toLocaleDateString("en-US",{month:"short",day:"numeric"})};var plus=function(n){var d=new Date(now.getTime());d.setDate(d.getDate()+n);return d};set("ctvHello",(h<12?"Good morning":h<18?"Good afternoon":"Good evening")+", Pat · Schindler");set("ctvDue",md(plus(20))+", 2:00 PM Central");set("ctvUntil1","Shared with you until "+md(plus(200)));set("ctvUntil2","Shared with you until "+md(plus(110)));set("ctvClosed1","Closed "+md(plus(-70))+". Awarded to Schindler. Documents are no longer available here. Your receipt is.");set("ctvClosed2","Closed "+md(plus(-90))+". Cancelled. Documents are no longer available here.")}function show(){if(!view)return;fillDates();lastFocus=document.activeElement;view.hidden=false;body.classList.add("contractor-preview");var x=$("ctvExitBtn");if(x)x.focus()}function hide(){if(!view)return;view.hidden=true;body.classList.remove("contractor-preview");if(lastFocus&&lastFocus.focus){try{lastFocus.focus()}catch(e){}}}function log(){var headers={"Content-Type":"application/json"};var t=token();if(t)headers.Authorization="Bearer "+t;try{fetch(WORKER_URL+"/view-as",{method:"POST",credentials:"include",headers:headers,body:JSON.stringify({view:"contractor"}),keepalive:true}).catch(function(){})}catch(e){}}function start(){if(!canView())return;try{sessionStorage.setItem(KEY,"contractor")}catch(e){}log();show()}function exit(){try{if(stored()==="contractor")sessionStorage.removeItem(KEY)}catch(e){}hide()}["viewAsContractorBtn","adminViewContractorBtn","adminPhoneContractorBtn"].forEach(function(id){var el=$(id);if(el)el.addEventListener("click",start)});var x=$("ctvExitBtn");if(x)x.addEventListener("click",exit);if(view)view.addEventListener("keydown",function(e){if(e.key==="Escape"){e.preventDefault();exit()}});function syncViewButtons(){var on=canView();["viewAsClientBtn","viewAsContractorBtn"].forEach(function(id){var el=$(id);if(el)el.hidden=!on})}var m=$("manageUsersBtn");if(m){var sync=function(){["adminViewContractorBtn","adminPhoneContractorBtn"].forEach(function(id){var el=$(id);if(el)el.hidden=m.hidden});syncViewButtons()};sync();new MutationObserver(sync).observe(m,{attributes:true,attributeFilter:["hidden"]})}var tries=0;(function wait(){var u=cu();if(!u){if(++tries<75)setTimeout(wait,200);return}syncViewButtons();if(stored()!=="contractor")return;if(canView())show();else{try{sessionStorage.removeItem(KEY)}catch(e){}}})()})();</script>
   
   
   <nav class="pt-tabs" id="ptTabs" aria-label="Phone navigation">
